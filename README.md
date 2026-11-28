@@ -6,7 +6,7 @@ Análise do discurso das campanhas de Lula e de Flávio Bolsonaro na eleição p
 
 ## Pergunta
 
-Como cada campanha construiu, com palavras, a sua identidade política? Quais sentidos ela juntou numa mesma cadeia, qual deles organizou o discurso (o ponto nodal) e contra quem ela se definiu (o antagonista)? E como as mesmas palavras, como "mudança", "soberania" e "povo", ganharam sentidos diferentes em cada lado?
+Como cada campanha construiu sua identidade política? Quais sentidos ela juntou numa mesma cadeia, qual deles organizou o discurso (o ponto nodal) e contra quem ela se definiu (o antagonista)? E como as mesmas palavras, como "mudança", "soberania" e "povo", ganharam sentidos diferentes em cada lado?
 
 ## Corpus
 
