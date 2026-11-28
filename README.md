@@ -38,7 +38,6 @@ A descrição completa está na página **Metodologia** do site.
 
 ## Limites
 
-- A codificação automática foi revista pelo pesquisador, mas ainda não passou por um teste formal de confiabilidade entre codificadores.
 - Só o texto é analisado. Imagem, edição e música ficam de fora.
 - Erros de transcrição passam para a análise.
 
